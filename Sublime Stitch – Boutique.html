@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sublime Stitch – Boutique</title>
+<meta name="claude:search" content="Website for Sublime Stitch, a custom tailoring and embroidery boutique in Semmancheri, Chennai. Visitors browse blouse, bridal, half saree and kids wear services and send an enquiry on WhatsApp. Plum, rani pink and gold fashion-house design with a sliding hero.">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;--bg:#fbf8f7;--fg:#241126;--mut:#6d5a6e;--line:#e4d8df;--gold:#c9a24b;--rani:#a81450;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#170b19;--fg:#f6edf3;--mut:#bba7bc;--line:#3b2740;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#170b19;--fg:#f6edf3;--mut:#bba7bc;--line:#3b2740;color-scheme:dark}
+*{box-sizing:inherit;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+body{background:var(--bg);color:var(--fg);font:300 16px/1.7 Jost,sans-serif}
+h1,h2,h3,.logo{font-family:'Bodoni Moda',Didot,serif;font-weight:400;line-height:1.1}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 5vw;flex-wrap:wrap}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.logo{font-size:1.5rem}
+nav{display:flex;gap:22px;font-size:.95rem}
+.hero{position:relative;min-height:78vh;overflow:hidden;color:#fff}
+.slide{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:8vh 5vw 11vh;opacity:0;visibility:hidden;transition:1s}
+.slide.on{opacity:1;visibility:visible}
+.f1{background-color:#8d0f43}.f2{background-color:#2f1140}.f3{background-color:#0f4a45}.f4{background-color:#8a5a12}
+.f{background-image:radial-gradient(circle at 50% 50%,#e8c56a55 2px,transparent 3px),repeating-linear-gradient(45deg,transparent 0 22px,#e8c56a26 22px 23px),repeating-linear-gradient(-45deg,transparent 0 22px,#e8c56a26 22px 23px),linear-gradient(160deg,#ffffff1f,#00000080);background-size:32px 32px,auto,auto,auto}
+h1{font-size:clamp(2.8rem,8vw,6.5rem);max-width:12ch}
+.slide p{max-width:44ch;margin:18px 0 26px;font-size:1.1rem}
+.btn{display:inline-block;align-self:flex-start;background:var(--gold);color:#241126;padding:13px 30px;font-weight:500;border:0;font-family:inherit;font-size:1rem;cursor:pointer}
+.dots{position:absolute;bottom:28px;left:5vw;display:flex;gap:8px}
+.dots button{width:38px;height:4px;border:0;background:#fff5;cursor:pointer}
+.dots .on{background:#fff}
+.tape{overflow:hidden;white-space:nowrap;background:#241126;color:var(--gold);padding:12px 0;font:1.2rem 'Bodoni Moda',serif}
+.tape div{display:inline-block;animation:run 24s linear infinite}
+.tape span{margin:0 28px}
+@keyframes run{to{transform:translateX(-50%)}}
+section{padding:80px 5vw}
+h2{font-size:clamp(2rem,4.5vw,3.4rem);margin-bottom:30px}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.tabs button{background:none;color:inherit;border:1px solid var(--line);padding:8px 20px;font:inherit;cursor:pointer}
+.tabs .on{background:var(--rani);border-color:var(--rani);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:30px 18px}
+.pic{aspect-ratio:3/4;overflow:hidden;border-radius:160px 160px 0 0}
+.pic i{display:block;height:100%;background-position:center;background-size:32px 32px,auto,auto,auto;transition:transform .6s}
+.card:hover i{transform:scale(1.12)}
+h3{font-size:1.45rem;margin:14px 0 4px}
+.card p,.mut{color:var(--mut)}
+.stitch{border-top:2px dashed var(--gold)}
+ol{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;counter-reset:s}
+li{counter-increment:s;border-top:2px dashed var(--gold);padding-top:16px}
+li::before{content:counter(s);font:2.6rem 'Bodoni Moda',serif;color:var(--rani)}
+.love{background:#3a0f30;color:#fbeef4}
+.big{font:clamp(4rem,14vw,9rem)/1 'Bodoni Moda',serif;color:var(--gold)}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px;margin:34px 0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:50px}
+input,select,textarea{width:100%;font:inherit;padding:12px;margin-bottom:12px;background:transparent;color:var(--fg);border:1px solid var(--line)}
+select option{background:var(--bg)}
+td{padding:4px 30px 4px 0}
+footer{padding:40px 5vw;background:#241126;color:#f6edf3}
+
+body{min-height:100vh;transition:background-color .5s,color .5s}
+body[data-v=home]{--bg:#fff7f2;--fg:#22081c;--mut:#5b3a50;--line:#dcc3cf;--rani:#a3004c;--b:#a3004c;--bt:#fff;color-scheme:light}
+body[data-v=shop]{--bg:#06302d;--fg:#fff;--mut:#cfe8e3;--line:#3d6b65;--rani:#ffd36a;--b:#ffd36a;--bt:#06302d;color-scheme:dark}
+body[data-v=how]{--bg:#ffd9a0;--fg:#2a0c00;--mut:#54240c;--line:#b9824a;--rani:#8a1c00;--b:#8a1c00;--bt:#fff;color-scheme:light}
+body[data-v=reviews]{--bg:#3d0a36;--fg:#fff;--mut:#f3d3ec;--line:#7c3d72;--rani:#ffd36a;--b:#ffd36a;--bt:#3d0a36;color-scheme:dark}
+body[data-v=visit]{--bg:#0f1746;--fg:#fff;--mut:#d3d9ff;--line:#47539a;--rani:#ffd36a;--b:#ffd36a;--bt:#0f1746;color-scheme:dark}
+.view{display:none;min-height:70vh}.view.on{display:block;animation:in .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes in{from{opacity:0;transform:translateY(36px)}}
+.love{background:none;color:inherit}.big,.tape{color:#ffd36a}.big{color:var(--rani)}
+section .btn{background:var(--b);color:var(--bt)}
+.tabs .on{background:var(--b);border-color:var(--b);color:var(--bt)}
+nav a{padding:2px 0;border-bottom:2px solid transparent;transition:.3s}nav a.on{border-color:var(--rani);color:var(--rani)}
+nav{flex-wrap:wrap}
+#wipe{position:fixed;inset:0;z-index:20;transform:translateY(100%);pointer-events:none}
+.pic svg{width:100%;height:100%;display:block}
+.pic i svg{filter:drop-shadow(0 14px 14px #0007)}
+.slide>svg{position:absolute;right:6vw;top:12%;height:64%;animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-18px) rotate(1.5deg)}}
+.slide>*:not(svg){position:relative}
+@media(max-width:700px){.slide>svg{right:-8vw;top:4%;height:42%}}
+
+.swipe,.grid{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:16px}
+.swipe>*,.grid>*{flex:0 0 min(78%,300px);scroll-snap-align:start}
+.arrows{display:flex;gap:10px;margin-top:14px}.arrows button{width:48px;height:48px;border-radius:50%;border:1px solid var(--fg);background:none;color:var(--fg);font-size:1.2rem;cursor:pointer}
+body[data-v=gallery]{--bg:#4a0716;--fg:#fff;--mut:#ffd9e0;--line:#8d3a4c;--rani:#ffd36a;--b:#ffd36a;--bt:#4a0716;color-scheme:dark}
+figure img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+figure button{margin-top:8px;background:none;border:1px solid var(--line);color:inherit;padding:6px 14px;cursor:pointer}
+#pics:empty,#pics:empty+.arrows{display:none}main{touch-action:pan-y pinch-zoom;min-height:85vh}.hero,.grid,.swipe{user-select:none}.grid,.swipe{cursor:grab}
+.view{display:block;min-height:0}.view.on{animation:none}
+nav{flex-wrap:nowrap;overflow-x:auto;max-width:100%;white-space:nowrap}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="#home">Sublime Stitch</a><nav><a href="#home">Home</a><a href="#shop">Collections</a><a href="#gallery">Our work</a><a href="#how">How it works</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav></header>
+<main><div class="view" data-n="home"><div class="hero">
+<div class="slide f f1 on"><h1>Your bridal blouse, made for you</h1><p>Aari and zardosi work, cut and stitched to your own measurements.</p><a class="btn" href="#visit">Book a fitting</a></div>
+<div class="slide f f2"><h1>A saree becomes a half saree</h1><p>Give a saree you love a second life as a festive set for your daughter.</p><a class="btn" href="#shop">See collections</a></div>
+<div class="slide f f3"><h1>First birthdays, tailored</h1><p>Custom outfits for little ones, finished with care.</p><a class="btn" href="#visit">Plan an outfit</a></div>
+<div class="dots"></div>
+</div>
+<div class="tape" aria-hidden="true"><div id="tape"></div></div>
+</div>
+<section class="view" data-n="shop"><h2>Collections</h2><div class="tabs" id="tabs"></div><div class="grid" id="grid"></div></section>
+<section class="view" data-n="gallery"><h2>Our work</h2><p id="note" class="mut">Photos of our latest pieces are coming soon.</p><div class="swipe" id="pics"></div>
+<p style="margin:18px 0"><a class="btn" target="_blank" rel="noopener" href="https://www.instagram.com/sublimestitchh/">See our work on Instagram</a></p>
+<div id="owner" hidden><label class="btn">Add photos<input id="file" type="file" accept="image/*" multiple hidden></label><p id="status" role="status"></p></div></section>
+<section class="view" data-n="how"><h2>From fabric to fitting</h2><ol>
+<li><h3>Share your idea</h3><p class="mut">Bring your fabric, saree or a reference picture.</p></li>
+<li><h3>Get measured</h3><p class="mut">Choose the neckline, sleeves and embroidery.</p></li>
+<li><h3>Stitch and embroider</h3><p class="mut">Agree a delivery date before work starts.</p></li>
+<li><h3>Try it on</h3><p class="mut">Ask for any fitting adjustment you need.</p></li></ol></section>
+<section class="view love" data-n="reviews"><div class="big">4.8</div><p>Google rating from 137 reviews, as of December 2026</p>
+<div class="quotes">
+<div><h3>A perfect fit</h3><p>Customers praise comfortable blouse fitting and elegant zardosi finishing.</p></div>
+<div><h3>Delivered on time</h3><p>Reviewers mention punctual delivery and willing alterations.</p></div>
+<div><h3>Patient listening</h3><p>Shoppers describe patient help in understanding what they wanted.</p></div></div>
+<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Sublime+Stitch+Boutique+Semmancheri&query_place_id=ChIJn4JiKABbUjoRa9uIRcfv_bw">Read reviews on Google</a></section>
+<section class="view" data-n="visit"><div class="two"><div><h2>Visit the boutique</h2>
+<p>First Floor, Superette Appaswamy, Rajiv Gandhi Salai (OMR), Kamaraj Nagar, Semmancheri, Chennai 600119</p>
+<p style="margin:14px 0"><a href="tel:+917200112503">+91 72001 12503</a></p>
+<p id="now" style="color:var(--rani);font-weight:500"></p>
+<table><tr><td>Wednesday to Monday</td><td>10:00 am – 8:30 pm</td></tr><tr><td>Tuesday</td><td>Closed</td></tr></table>
+<p style="margin-top:20px"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=12.8761658,80.2264581">Get directions</a></p></div>
+<div><h2>Send an enquiry</h2>
+<input id="n" placeholder="Your name" aria-label="Your name">
+<select id="s" aria-label="Service"></select>
+<textarea id="m" rows="4" placeholder="Occasion, date needed, design ideas" aria-label="Details"></textarea>
+<a class="btn" id="wa" target="_blank" rel="noopener">Send on WhatsApp</a></div></div></section>
+</main>
+<footer><div class="logo">Sublime Stitch</div><p>Boutique and custom tailoring, Semmancheri, Chennai</p><p><a target="_blank" rel="noopener" href="https://www.instagram.com/sublimestitchh/">Instagram: @sublimestitchh</a></p></footer>
+<script>
+const $=i=>document.getElementById(i);
+// To add a real photo, put its data URI or asset URL in the 5th slot
+const items=[["Bridal aari blouses","Bridal","Detailed hand embroidery for your big day.","f1",""],
+["Zardosi blouses","Bridal","Rich metallic work with an elegant finish.","f4",""],
+["Designer blouses","Everyday","Necklines and sleeves chosen by you.","f2",""],
+["Half saree sets","Festive","Stitched from new fabric or a treasured saree.","f3",""],
+["Kids’ occasion wear","Kids","Birthday and festival outfits to measure.","f1",""],
+["Alterations","Everyday","Fitting corrections and refinements.","f2",""]];
+
+// Drawn outfit artwork
+function art(k,c){const P={blouse:'M70 70Q100 112 130 70L170 88L190 150L158 162L146 130L142 200H58L54 130L42 162L10 150L30 88Z',skirt:'M76 30Q100 56 124 30L146 42L152 80L132 84L128 100H72L68 84L48 80L54 42ZM72 112H128L182 250Q100 270 18 250Z',frock:'M78 60Q100 84 122 60Q154 58 154 92L126 100L122 124L172 224Q100 248 28 224L78 124L74 100L46 92Q46 58 78 60Z'};
+const hem={blouse:'M60 188H140M14 143L44 154M186 143L156 154M70 76Q100 122 130 76',skirt:'M24 238Q100 258 176 238M32 224Q100 242 168 224M76 36Q100 66 124 36M74 116H126',frock:'M36 216Q100 238 164 216M80 124H120M78 66Q100 92 122 66'};
+return `<svg viewBox="0 0 200 270" aria-hidden="true"><path d="${P[k]}" fill="${c}" stroke="#ffe29a" stroke-width="2"/><path d="${hem[k]}" fill="none" stroke="#ffd36a" stroke-width="7" stroke-linecap="round" stroke-dasharray="0 11"/><path d="${hem[k]}" fill="none" stroke="#ffd36a" stroke-width="1.5" transform="translate(0 -7)"/></svg>`}
+const looks=[["blouse","#c2185b"],["blouse","#5b1a78"],["blouse","#0f766e"],["skirt","#b3124f"],["frock","#e0567f"],["blouse","#1f3a93"]];
+function draw(c){$('grid').innerHTML=items.filter(x=>c=="All"||x[1]==c).map(x=>`<a class="card" href="#visit" data-s="${x[0]}"><div class="pic"><i class="f ${x[3]}" ${x[4]?`style="background:url(${x[4]}) center/cover"`:''}>${x[4]?'':art(...looks[items.indexOf(x)])}</i></div><h3>${x[0]}</h3><p>${x[2]}</p></a>`).join('')}
+["All","Bridal","Festive","Everyday","Kids"].forEach((c,i)=>{const b=document.createElement('button');b.textContent=c;if(!i)b.className='on';b.onclick=()=>{[...$('tabs').children].forEach(e=>e.className='');b.className='on';draw(c)};$('tabs').append(b)});
+draw("All");
+items.forEach(x=>$('s').add(new Option(x[0])));
+function link(){$('wa').href='https://wa.me/917200112503?text='+encodeURIComponent(`Hello Sublime Stitch, I am ${$('n').value||'interested'}. Service: ${$('s').value}. ${$('m').value}`)}
+['n','s','m'].forEach(i=>$(i).oninput=link);link();
+$('grid').onclick=e=>{const a=e.target.closest('.card');if(a){$('s').value=a.dataset.s;link()}};
+$('tape').innerHTML=["Aari work","Zardosi","Bridal blouses","Half sarees","Kids’ wear","Alterations"].map(t=>`<span>${t}</span>`).join('').repeat(4);
+const sl=document.querySelectorAll('.slide'),dots=document.querySelector('.dots');let cur=0,t;
+function go(n){cur=n;sl.forEach((s,i)=>{s.classList.toggle('on',i==n);dots.children[i].className=i==n?'on':''})}
+function auto(){clearInterval(t);if(!matchMedia('(prefers-reduced-motion:reduce)').matches)t=setInterval(()=>go((cur+1)%sl.length),5000)}
+sl.forEach((s,i)=>{const b=document.createElement('button');b.setAttribute('aria-label','Slide '+(i+1));b.onclick=()=>{go(i);auto()};dots.append(b)});go(0);auto();
+
+[["blouse","#d81b60"],["skirt","#c2185b"],["frock","#e0567f"]].forEach((a,i)=>sl[i].insertAdjacentHTML('afterbegin',art(...a)));
+const views=[...document.querySelectorAll('.view')],links=[...document.querySelectorAll('nav a')],head=document.querySelector('header');
+views.forEach(v=>v.id=v.dataset.n);
+let here='';
+function spy(){let n='home';const line=innerHeight*.45;views.forEach(v=>{if(v.getBoundingClientRect().top<line)n=v.id});
+if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)n='visit';
+if(n===here)return;here=n;document.body.dataset.v=n;links.forEach(l=>{const on=l.hash=='#'+n;l.classList.toggle('on',on);if(on)l.parentNode.scrollTo({left:l.offsetLeft-l.parentNode.offsetLeft-40,behavior:'smooth'})})}
+addEventListener('scroll',spy,{passive:true});addEventListener('resize',spy);
+const pad=()=>document.documentElement.style.scrollPaddingTop=head.offsetHeight+'px';addEventListener('resize',pad);pad();spy();
+if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();
+// Arrows for swipe rows
+document.querySelectorAll('.swipe,.grid').forEach(r=>{const a=document.createElement('div');a.className='arrows';[['‹',-1,'Previous'],['›',1,'Next']].forEach(([t,d,l])=>{const b=document.createElement('button');b.textContent=t;b.setAttribute('aria-label',l);b.onclick=()=>r.scrollBy({left:d*318});a.append(b)});r.after(a)});
+// Swipe with finger or mouse: banner changes slide, card rows scroll, elsewhere changes page
+const order=['home','shop','gallery','how','reviews','visit'],m=document.querySelector('main');
+let st=null,dragged=false;
+m.addEventListener('dragstart',e=>e.preventDefault());
+m.addEventListener('pointerdown',e=>{dragged=false;if(e.button||e.target.closest('input,select,textarea,button,label,.tabs'))return;const row=e.target.closest('.grid,.swipe');if(row&&e.pointerType!='mouse')return;st={x:e.clientX,y:e.clientY,row,left:row?row.scrollLeft:0,hero:e.target.closest('.hero')}});
+addEventListener('pointermove',e=>{if(!st)return;const dx=e.clientX-st.x;if(Math.abs(dx)>8)dragged=true;if(st.row&&dragged){st.row.style.scrollSnapType='none';st.row.style.scrollBehavior='auto';st.row.scrollLeft=st.left-dx}});
+addEventListener('pointercancel',()=>st=null);
+addEventListener('pointerup',e=>{if(!st)return;const {x,y,row,hero}=st;st=null;const dx=e.clientX-x;if(row){row.style.scrollSnapType=row.style.scrollBehavior='';return}
+if(Math.abs(dx)<45||Math.abs(dx)<1.3*Math.abs(e.clientY-y))return;const d=dx<0?1:-1;
+if(hero){go((cur+d+sl.length)%sl.length);auto()}});
+m.addEventListener('click',e=>{if(dragged){e.preventDefault();e.stopPropagation();dragged=false}},true);
+// Boutique photos: editors upload, everyone signed in can view
+(async()=>{if(!window.claude)return;const [db,assets]=await Promise.all([claude.use('db'),claude.use('assets')]);if(!db)return;
+$('owner').hidden=!assets;
+db.collection('photos').orderBy('at','desc').onSnapshot(q=>{$('note').hidden=q.docs.length>0;$('pics').replaceChildren(...q.docs.map(d=>{const f=document.createElement('figure'),i=new Image();i.src='/_blob/'+encodeURIComponent(d.data().asset);i.alt='Sublime Stitch design';i.loading='lazy';f.append(i);
+if(assets){const b=document.createElement('button');b.textContent='Remove';b.onclick=async()=>{try{await db.doc('photos/'+d.id).delete();await assets.delete(d.data().asset)}catch(e){$('status').textContent='Could not remove: '+e.message}};f.append(b)}return f}))},e=>{$('status').textContent='Photos could not load.'});
+$('file').onchange=async e=>{for(const file of e.target.files){try{$('status').textContent='Uploading '+file.name;const a=await assets.upload(file);await db.doc('photos/'+a.id).set({asset:a.id,at:Date.now()});$('status').textContent='Photo added.'}catch(err){$('status').textContent='Upload failed: '+err.message}}e.target.value=''}})();
+const d=new Date(Date.now()+19800000),day=d.getUTCDay(),min=d.getUTCHours()*60+d.getUTCMinutes();
+$('now').textContent=day!=2&&min>=600&&min<1230?'Open now':'Closed now';
+</script>
+</body>
+</html>
